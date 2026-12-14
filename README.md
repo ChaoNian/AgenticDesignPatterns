@@ -47,3 +47,6 @@ AI Agent 应用精细化评测：评测体系设计与工程实践; https://mp.w
 
 
 深入理解 AI Agent https://bojieli.github.io/ai-agent-book/astro/#contents
+
+Hello-Agents 是 Datawhale 社区的系统性智能体学习教程。如今 Agent 构建主要分为两派，一派是 Dify，Coze，n8n 这类软件工程类 Agent，其本质是流程驱动的软件开发
+https://github.com/datawhalechina/Hello-Agents
